@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Hermes</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f8fcda;
+      color: #7c6354;
+      line-height: 1.7;
+      padding: 3rem 1.5rem 4rem;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 1.8rem; margin-bottom: .4rem; }
+    .sub { font-size: .95rem; opacity: .8; margin-bottom: 2rem; }
+    h2 { font-size: 1.1rem; margin: 2rem 0 .5rem; }
+    p, li { font-size: 1rem; }
+    ul { padding-left: 1.3rem; }
+    li { margin: .35rem 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: .8rem; font-size: .95rem; }
+    th, td { text-align: left; padding: .55rem .7rem; border-bottom: 1px solid #e3e9c2; vertical-align: top; }
+    th { background: #e3e9c2; font-weight: bold; }
+    footer {
+      margin-top: 3rem; padding-top: 1.2rem;
+      border-top: 1px solid #e3e9c2;
+      font-size: .9rem; opacity: .85;
+    }
+    a { color: #7c6354; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <div class="sub">Hermes — personal automation assistant &nbsp;·&nbsp; Last updated: 12 November 2026</div>
+
+  <p>
+    This policy describes how <strong>Hermes</strong> ("the app") handles data from
+    Google accounts. Hermes is a private, single-user application operated by
+    Juan Miranda for personal use only. It is not offered to the public, has no
+    other users, and offers no sign-up.
+  </p>
+
+  <h2>1. What the app accesses</h2>
+  <p>Only after the owner explicitly grants permission through Google's OAuth consent screen, Hermes may access:</p>
+  <table>
+    <tr><th>Google service</th><th>What is accessed</th><th>Why</th></tr>
+    <tr>
+      <td>Gmail</td>
+      <td>Message metadata, message bodies and attachments of messages matching a narrow search (e.g. receipts and invoices from the last few days); applying a label to processed messages</td>
+      <td>To identify purchase receipts and mark them as filed</td>
+    </tr>
+    <tr>
+      <td>Google Sheets</td>
+      <td>Appending rows to one specific personal expenses spreadsheet</td>
+      <td>To record each receipt's vendor, date and amount</td>
+    </tr>
+    <tr>
+      <td>Google Drive</td>
+      <td>Storing and reading files the app itself creates or downloads</td>
+      <td>To keep invoice attachments next to their spreadsheet entries</td>
+    </tr>
+    <tr>
+      <td>Google Calendar</td>
+      <td>Event titles, times and locations</td>
+      <td>To include upcoming commitments in a daily summary</td>
+    </tr>
+    <tr>
+      <td>Contacts (read-only)</td>
+      <td>Names and email addresses, used only to resolve a sender to a person</td>
+      <td>To label receipts with a clean vendor name</td>
+    </tr>
+  </table>
+
+  <h2>2. Google API Services User Data Policy</h2>
+  <p>
+    Hermes's use and transfer of information received from Google APIs adheres to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+    including the <strong>Limited Use</strong> requirements. Specifically:
+  </p>
+  <ul>
+    <li>Google user data is used only to provide the features described above.</li>
+    <li>It is <strong>never</strong> sold, rented, or transferred to third parties.</li>
+    <li>It is <strong>never</strong> used for advertising, profiling, or to train or improve machine learning models.</li>
+    <li>No human other than the account owner reads the data.</li>
+  </ul>
+
+  <h2>3. Where data is stored</h2>
+  <p>
+    Extracted receipt fields (vendor, date, amount, currency) and the OAuth
+    credentials are stored on the owner's own private server. Credentials are kept
+    in a local file readable only by the app's system user. Transmitted data goes
+    only to Google's official API endpoints over HTTPS — no other server receives it.
+  </p>
+
+  <h2>4. Retention and deletion</h2>
+  <ul>
+    <li>Receipt rows remain in the owner's spreadsheet until the owner deletes them.</li>
+    <li>Email content is processed in memory and is not retained; only the extracted fields and a message identifier are kept, to prevent duplicate filing.</li>
+    <li>OAuth tokens remain valid until the owner revokes them.</li>
+  </ul>
+  <p>
+    To revoke access at any time, visit
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>
+    and remove Hermes. To request deletion of any stored data, email the address below;
+    requests are actioned within 7 days.
+  </p>
+
+  <h2>5. Security</h2>
+  <p>
+    The app runs on a private server with no public inbound access. Credentials are
+    not shared, embedded in client-side code, or committed to any public repository.
+  </p>
+
+  <h2>6. Children</h2>
+  <p>The app is not directed at children and has no users other than its owner.</p>
+
+  <h2>7. Changes</h2>
+  <p>
+    If this policy changes, the "last updated" date above changes with it, and the
+    current version always lives at this URL.
+  </p>
+
+  <h2>8. Contact</h2>
+  <p>
+    Juan Miranda — <a href="mailto:juansemiranda7@gmail.com">juansemiranda7@gmail.com</a>
+  </p>
+
+  <footer>
+    <a href="./">← Back to Hermes</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hermes — Personal Automation Assistant</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f8fcda;
+      color: #7c6354;
+      line-height: 1.7;
+      padding: 3rem 1.5rem 4rem;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    .brand {
+      display: flex; align-items: center; gap: .75rem;
+      margin-bottom: 2rem;
+    }
+    .mark {
+      width: 48px; height: 48px; border-radius: 12px;
+      background: #e3e9c2; border: 2px solid #7c6354;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: bold; font-size: 1.4rem;
+    }
+    h1 { font-size: 1.9rem; line-height: 1.25; }
+    .sub { font-size: .95rem; opacity: .8; }
+    h2 { font-size: 1.15rem; margin: 2.2rem 0 .6rem; }
+    p, li { font-size: 1rem; }
+    ul { padding-left: 1.3rem; }
+    li { margin: .35rem 0; }
+    .card {
+      background: #fffff0;
+      border: 1px solid #e3e9c2;
+      border-radius: 10px;
+      padding: 1.2rem 1.4rem;
+      margin-top: 1rem;
+    }
+    code {
+      background: #e3e9c2; border-radius: 4px;
+      padding: .1rem .35rem; font-size: .92em;
+    }
+    footer {
+      margin-top: 3rem; padding-top: 1.2rem;
+      border-top: 1px solid #e3e9c2;
+      font-size: .9rem; opacity: .85;
+    }
+    a { color: #7c6354; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <div class="mark">H</div>
+    <div>
+      <h1>Hermes</h1>
+      <div class="sub">A personal automation assistant</div>
+    </div>
+  </div>
+
+  <p>
+    Hermes is a private, single-user automation assistant. It runs on a personal
+    server owned by Juan Miranda and connects to that same owner's Google account
+    to handle routine chores: filing purchase receipts into a spreadsheet,
+    surfacing what needs attention in the inbox, and preparing a short daily
+    summary of calendar and email.
+  </p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Reads recent email to find purchase receipts and invoices, then appends the amount, vendor and date as a row in a personal expenses spreadsheet.</li>
+    <li>Labels the processed messages so nothing is filed twice.</li>
+    <li>Reads calendar events to include upcoming commitments in a daily summary.</li>
+    <li>Files attachments (such as e-invoices) alongside the corresponding spreadsheet row.</li>
+  </ul>
+
+  <h2>Who can use it</h2>
+  <div class="card">
+    <p>
+      Hermes is <strong>not a public product</strong>. It has exactly one user — its
+      owner — and it is not distributed, published to app stores, or offered to
+      other people. There is no sign-up, no account creation, and no way for a
+      third party to grant it access to their data.
+    </p>
+  </div>
+
+  <h2>How it accesses your data</h2>
+  <p>
+    Access is granted through Google's standard OAuth 2.0 consent flow, and only
+    for the account that authorizes it. Credentials are stored locally on the
+    owner's server and are never sent anywhere except to Google's own APIs.
+    The app never sells, shares, or transfers Google user data to any third party,
+    and it does not use that data for advertising or to train machine learning
+    models.
+  </p>
+
+  <h2>Privacy</h2>
+  <p>
+    See the <a href="privacy.html">privacy policy</a> for exactly what is stored,
+    how long it is kept, and how to request deletion.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Juan Miranda — <a href="mailto:juansemiranda7@gmail.com">juansemiranda7@gmail.com</a>
+  </p>
+
+  <footer>
+    Last updated: 12 November 2026 &nbsp;·&nbsp;
+    <a href="privacy.html">Privacy policy</a>
+  </footer>
+</main>
+</body>
+</html>
