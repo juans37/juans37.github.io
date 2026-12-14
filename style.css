@@ -111,3 +111,8 @@ h1 span{display:block}
 .flow small{display:block;color:var(--muted);font-size:.88rem}
 .cs-cta{background:var(--alt)}
 .more{margin-top:.8rem;font-weight:600}
+.isofig{margin:1.4rem 0 2rem}
+.isowrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.isowrap svg{display:block;width:100%;min-width:760px;height:auto}
+.isohint{display:none;font-size:.85rem;color:var(--muted);margin-top:.5rem}
+@media (max-width:760px){.isohint{display:block}}
